@@ -1,0 +1,1252 @@
+:root {
+    --font-h: "Aclonica", sans-serif;
+}
+
+.main {
+    background-image: url('https://themewagon.github.io/beko/img/body_bg.png');
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+}
+
+header {
+    background-image: url('https://themewagon.github.io/beko/img/banner_bg.png');
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+}
+
+.togg {
+    color: white;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 3px 7px;
+    font-size: 29px;
+    border: none;
+}
+
+.di2-he {
+    color: white;
+    padding-top: 120px;
+    padding-left: 15px;
+}
+
+.di2-he p:nth-child(1) {
+    text-transform: capitalize;
+    font-family: var(--font-h);
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.di2-he p:nth-child(2) {
+    line-height: 2;
+}
+
+.wat {
+    background-image: -webkit-gradient(linear, right top, left top, from(#ff0000), color-stop(51%, #c6019a), to(#ff0000));
+    border: none;
+    color: white;
+    font-family: var(--font-h);
+    padding: 6px 18px;
+    margin-left: 10px;
+    text-transform: capitalize;
+}
+
+
+
+.di1-sect1 {
+    width: 100%;
+}
+
+.di1-sect1 img {
+    width: 30%;
+    font-size: 20px;
+    margin: 5px;
+    background-color: transparent;
+    color: #212529;
+}
+
+.sect2 {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.di1-sect2 {
+    width: 100%;
+    padding-top: 30px;
+
+
+}
+
+.di1-sect2 img {
+    width: 100%;
+}
+
+.sub2-sect2 {
+    padding: 10px;
+}
+
+.sub2-sect2 p:nth-child(1) {
+    color: white;
+    text-transform: capitalize;
+    font-family: var(--font-h);
+    font-size: 25px;
+
+}
+
+.sub2-sect2 p:nth-child(2) {
+    color: white;
+    line-height: 2;
+}
+
+.sect3 {
+    background-image: url('https://themewagon.github.io/beko/img/live_stareams_bg.png');
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.di1-sect3 p:nth-child(1) {
+    background-image: url('https://themewagon.github.io/beko/img/Shape_text.png');
+    background-size: cover;
+    background-position: center;
+    width: 25%;
+    padding-top: 10px;
+    padding-left: 15px;
+    height: 35px;
+
+}
+
+.di1-sect3 p:nth-child(1) span {
+    color: rgb(245, 131, 131);
+    font-size: 28px;
+    font-family: var(--font-h);
+    font-weight: 600;
+
+}
+
+.di1-sect3 p:nth-child(2) {
+    color: white;
+    font-family: var(--font-h);
+    padding-left: 10px;
+    font-size: 28px;
+}
+
+
+.my-slider .item img {
+    /* margin-top: 10px; */
+    height: 250px;
+}
+
+/* .abc {
+    height: 8rem;
+    background-color: aqua;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+
+
+
+
+.di1-sect4 {
+    background-image: url('https://themewagon.github.io/beko/img/latest_war_img.png');
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+}
+
+
+.last {
+    font-family: var(--font-h);
+}
+
+.di1-sect4 p:nth-child(1) {
+    width: 100%;
+    text-align: center;
+    padding-top: 90px;
+
+
+}
+
+.di1-sect4 p:nth-child(2) {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-family: var(--font-h);
+}
+
+.di1-sect4 p:nth-child(3) {
+    color: white;
+    text-align: center;
+    font-family: var(--font-h);
+
+}
+
+.di1-sect4 p:nth-child(4) {
+    color: #ff0000;
+    text-align: center;
+    font-family: var(--font-h);
+}
+
+.di1-sect4 p:nth-child(5) {
+    width: 100%;
+    text-align: center;
+
+}
+
+.di1-sect4 p:nth-child(5) img {
+    width: 20%;
+    margin: 10px;
+}
+
+.di1-sect4 p:nth-child(5) span {
+    color: white;
+    font-family: var(--font-h);
+    font-weight: 800;
+}
+
+.sub1-sect4 {
+    text-align: center;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.sub1-sect4 img {
+    width: 15%;
+
+}
+
+.sub1-sect4 p {
+    color: white;
+    font-family: var(--font-h);
+    padding-top: 8px;
+
+}
+
+.sub2-sect4 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.sub2-sect4 p:nth-child(1) {
+    background: linear-gradient(to right, #ff0000 0%, #c6019a 50%, #ff0000 100%);
+    background-position: center;
+    background-size: cover;
+    background-clip: text;
+    font-family: var(--font-h);
+    text-transform: capitalize;
+}
+
+.sub2-sect4 p:nth-child(2) {
+    color: white;
+    text-transform: capitalize;
+    font-family: var(--font-h);
+
+}
+
+.di2-sect4 {
+    background-image: url('https://themewagon.github.io/beko/img/latest_war_img_1.png');
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+}
+
+.di2-sect4 p:nth-child(1) {
+    width: 100%;
+    text-align: center;
+    padding-top: 90px;
+
+
+}
+
+.di2-sect4 p:nth-child(2) {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-family: var(--font-h);
+}
+
+.di2-sect4 p:nth-child(3) {
+    color: white;
+    text-align: center;
+    font-family: var(--font-h);
+
+}
+
+.di2-sect4 p:nth-child(4) {
+    color: #ff0000;
+    text-align: center;
+    font-family: var(--font-h);
+}
+
+.di2-sect4 p:nth-child(5) {
+    width: 100%;
+    text-align: center;
+
+}
+
+.di2-sect4 p:nth-child(5) img {
+    width: 20%;
+    margin: 10px;
+}
+
+.di2-sect4 p:nth-child(5) span {
+    color: white;
+    font-family: var(--font-h);
+    font-weight: 800;
+}
+
+.di1-sect5 {
+    width: 100%;
+}
+
+.di1-sect5 img {
+    width: 100%;
+    height: 280px;
+}
+
+.di1-sect6 {
+    padding-top: 50px;
+}
+
+.di1-sect6 p:nth-child(1) {
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    font-family: var(--font-h);
+
+}
+
+.di2-sect6 {
+    background-image: url('https://themewagon.github.io/beko/img/event_bg.png');
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 150px;
+
+}
+
+.di2-sect6 .ph {
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: var(--font-h);
+    font-size: 20px;
+}
+
+.sub1-sect6 p:nth-child(1) {
+    color: white;
+    font-size: 30px;
+    font-family: var(--font-h);
+}
+
+.sub1-sect6 p:nth-child(2) {
+    color: white;
+    font-family: var(--font-h);
+    font-size: 19px;
+    text-transform: capitalize;
+    padding-left: 10px;
+}
+
+.sub2-sect6 p:nth-child(1) {
+    color: white;
+    font-size: 30px;
+    font-family: var(--font-h);
+}
+
+.sub2-sect6 p:nth-child(2) {
+    color: white;
+    font-family: var(--font-h);
+    font-size: 19px;
+    text-transform: capitalize;
+    padding-left: px;
+}
+
+.sect7 {
+    padding-top: 80px;
+}
+
+.pri {
+    color: white;
+    text-align: center;
+    font-family: var(--font-h);
+    font-size: 20px;
+    padding-bottom: 15px;
+}
+
+.sub1-sect7 {
+    background-color: rgb(10, 3, 21);
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.sub2-sect7 {
+    background-image: url('https://themewagon.github.io/beko/img/pricing_bg.png');
+    width: 100%;
+    height: 150px;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+}
+
+.sub2-sect7 p:nth-child(1) {
+    color: white;
+    text-transform: capitalize;
+    font-family: var(--font-h);
+    text-align: center;
+    padding-top: 30px;
+    font-size: 20px;
+}
+
+.sub2-sect7 p:nth-child(2) {
+    color: white;
+    text-transform: capitalize;
+    font-family: var(--font-h);
+    text-align: center;
+    padding-top: 3px;
+    font-size: 30px;
+}
+
+.sub2-sect7 ul .li {
+    text-align: center;
+    list-style: none;
+    color: gray;
+    text-transform: capitalize;
+    font-size: 18px;
+}
+
+ul .two {
+    border-bottom: 2px dotted gray;
+    width: 80%;
+    font-size: 20px;
+    border-top: 2px dotted gray;
+    margin: 10px auto;
+    padding: 5px;
+
+}
+
+.choose {
+    background-color: transparent;
+    border: 2px solid rgb(128, 0, 79);
+    color: white;
+    font-family: var(--font-h);
+    padding: 6px 18px;
+    margin-left: 10px;
+    text-transform: capitalize;
+}
+
+.choose:hover {
+    background-image: -webkit-gradient(linear, right top, left top, from(#ff0000), color-stop(51%, #c6019a), to(#ff0000));
+    ;
+
+}
+
+.sub1-foo {
+    width: 100%;
+}
+
+.sub1-foo p:nth-child(2) {
+    color: rgb(197, 196, 196);
+    margin: 10px;
+    padding-top: 20px;
+
+}
+
+.sub2-foo {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.sub2-foo p:nth-child(1) {
+    color: white;
+    font-family: var(--font-h);
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.sub2-foo p:nth-child(2) {
+    color: gray;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    margin-left: 10px;
+
+}
+
+.sub2-foo p:nth-child(3) {
+    color: gray;
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-bottom: 0;
+    margin-left: 10px;
+
+}
+
+.sub2-foo p:nth-child(3) a {
+    color: gray;
+    text-decoration: none;
+}
+
+.sub2-foo p:nth-child(4) {
+    color: gray;
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-left: 10px;
+
+}
+
+.sub2-foo p:nth-child(4) a {
+    color: gray;
+    text-decoration: none;
+}
+
+.sub3-foo {
+    width: 100%;
+}
+
+.sub3-foo p {
+    color: white;
+    text-transform: capitalize;
+    font-family: var(--font-h);
+    font-size: 19px;
+
+}
+
+.sub3-foo ul {
+    list-style: none;
+
+}
+
+.sub3-foo ul li a {
+    text-decoration: none;
+    color: gray;
+    text-transform: capitalize;
+    line-height: 2;
+
+}
+
+.sub4-foo {
+    width: 100%;
+}
+
+.sub4-foo p:nth-child(1) {
+    color: white;
+    font-family: var(--font-h);
+    text-transform: capitalize;
+    font-size: 19px;
+    margin-bottom: 5px;
+    margin-top: 15px;
+
+}
+
+.sub4-foo p:nth-child(2) {
+    color: gray;
+    margin-left: 10px;
+}
+
+.di2-foo {
+    width: 100%;
+    height: 150px;
+    background-color: rgb(10, 3, 21);
+    color: rgb(126, 126, 128);
+}
+
+.di2-foo p:nth-child(1) {
+    padding: 30px 10px 0px 10px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.di2-foo p:nth-child(1) span {
+    color: #ff0000;
+}
+
+.di2-foo p:nth-child(2) {
+    text-align: center;
+
+
+}
+
+.di2-foo p:nth-child(2) a {
+    margin: 8px;
+}
+
+.di2-foo p:nth-child(2) a:hover {
+    color: #ff0000;
+}
+
+@media (min-width:576px) {
+
+    .di2-sect6 {
+        height: 280px;
+        margin-top: 30px;
+        padding-top: 30px;
+    }
+
+    .sub1-sect7 {
+        width: 40%;
+    }
+
+    .sub1-foo {
+        width: 45%;
+    }
+
+    .sub2-foo {
+        width: 45%;
+    }
+
+    .sub3-foo {
+        width: 45%;
+    }
+
+    .sub4-foo {
+        width: 45%;
+    }
+
+}
+
+@media (min-width:768px) {
+
+    .togg {
+
+        border-radius: 5px;
+    }
+
+    .togg i {
+        font-size: 20px;
+    }
+
+    .di2-he {
+        width: 50%;
+        margin-left: 20px;
+    }
+
+    .di1-sect1 img {
+        width: 20%;
+        margin: 10px auto;
+    }
+
+    .di1-sect3 {
+        margin-top: 50px;
+    }
+
+    .di1-sect3 p:nth-child(1) {
+        width: 60%;
+        padding-top: 5px;
+        padding-left: 20px;
+        height: 50px;
+        margin-bottom: 0;
+    }
+
+    .di1-sect3 p:nth-child(2) {
+        margin-bottom: 0;
+    }
+
+    .my-slider {
+        width: 60%;
+    }
+
+    .item img {
+        height: 700px;
+        margin-top: 20px;
+    }
+
+    .last {
+        padding-top: 30px;
+    }
+
+    .di1-sect4 p:nth-child(5) img {
+        width: 10%;
+        margin: 10px;
+    }
+
+    .sub1-sect4 {
+        text-align: center;
+        margin-top: 50px;
+        width: 45%;
+    }
+
+    .sub1-sect4 img {
+        width: 10%;
+        margin: 5px 19px 5px 30px;
+
+    }
+
+    .sub2-sect4 {
+        text-align: center;
+        margin-top: 10px;
+        width: 45%;
+    }
+
+    .di2-sect4 p:nth-child(5) img {
+        width: 10%;
+        margin: 10px;
+    }
+
+    .di1-sect5 {
+        width: 100%;
+    }
+
+    .di1-sect5 img {
+        width: 49%;
+        height: 280px;
+    }
+
+    .di1-sect6 {
+        padding-top: 60px;
+    }
+
+
+    .di2-sect6 {
+        width: 80%;
+        height: 260px;
+        margin: 0 auto;
+    }
+
+    .di2-sect6 .ph {
+        font-size: 30px;
+        padding-top: 30px;
+    }
+
+    .sub1-sect6 p:nth-child(1) {
+        font-size: 35px;
+    }
+
+    .sub2-sect6 p:nth-child(1) {
+        font-size: 35px;
+    }
+
+    .sect7 {
+        padding-top: 80px;
+        width: 100%;
+    }
+
+    .sub1-sect7 {
+        width: 40%;
+    }
+
+    .sub1-foo {
+        width: 45%;
+    }
+
+    .sub2-foo {
+        width: 45%;
+        margin-top: 20px;
+
+    }
+
+    .sub3-foo {
+        width: 48%;
+
+    }
+
+    .sub4-foo {
+        width: 48%;
+    }
+
+    .di2-foo {
+        width: 100%;
+        height: 100px;
+    }
+
+}
+
+@media (min-width:992px) {
+
+    .togg {
+        border: none;
+        border-radius: 5px;
+    }
+
+    .togg i {
+        font-size: 20px;
+    }
+
+    .in {
+        padding: 30px 30px;
+    }
+
+    .di2-he {
+        width: 50%;
+        margin-left: 20px;
+    }
+
+    .di2-he p:nth-child(1) {  
+      font-size: 39px;
+    }
+
+    .di2-he p:nth-child(2) {
+        line-height: 2;
+        font-size: 20px;
+    }
+
+    .wat {
+        padding: 15px 18px;
+    }
+
+    .di1-sect1 img {
+        width: 20%;
+        font-size: 20px;
+        margin: 10px auto;
+    }
+
+    .sect2 {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        width: 100%;
+    }
+
+    .di1-sect2 {
+        width: 30%;
+        padding-top: 30px;
+    }
+
+    .di2-sect2 {
+        width: 50%;
+        margin-top: 25px;
+    }
+
+    .sub2-sect2 {
+        padding: 10px;
+        width: 100%;
+    }
+
+    .sect3 {
+        margin-bottom: 80px;
+    }
+
+    .di1-sect3 {
+        margin-top: 50px;
+    }
+
+    .di1-sect3 p:nth-child(1) {
+        width: 60%;
+        padding-top: 5px;
+        padding-left: 20px;
+        height: 50px;
+        margin-bottom: 0;
+
+    }
+
+    .di1-sect3 p:nth-child(2) {
+        margin-bottom: 0;
+    }
+
+    .item img {
+        height: 800px;
+    }
+
+    .item:hover {
+        background-color: linear-gradient(to left, rgb(255, 0, 0) 0%, rgb(198, 1, 154) 51%, rgb(255, 0, 0) 100%);
+    }
+
+    .di1-sect4:hover {
+        background-image: linear-gradient(to left, rgb(255, 0, 0, 0.7) 0%, rgb(198, 1, 154, 0.7) 51%, rgb(255, 0, 0, 0.7) 100%), url('https://themewagon.github.io/beko/img/latest_war_img.png');
+
+
+    }
+
+    .last {
+        padding-top: 30px;
+    }
+
+    .di1-sect4 p:nth-child(5) img {
+        width: 10%;
+        margin: 10px;
+    }
+
+    .di11-sect4 {
+        width: 55%;
+    
+    }
+
+    .sub1-sect4 {
+        text-align: center;
+        margin-top: 50px;
+        width: 45%;
+    }
+
+    .sub1-sect4 img {
+        width: 20%;
+        margin: 5px 19px 5px 30px;
+
+    }
+
+    .sub2-sect4 {
+        text-align: center;
+        margin-top: 40px;
+        width: 45%;
+    }
+
+    .di2-sect4 {
+        width: 40%;
+        height: 500px;
+        margin-top: 40px;
+    }
+
+    .di2-sect4:hover {
+        background-image: linear-gradient(to left, rgb(255, 0, 0, 0.7) 0%, rgb(198, 1, 154, 0.7) 51%, rgb(255, 0, 0, 0.7) 100%), url('https://themewagon.github.io/beko/img/latest_war_img_1.png');
+    }
+
+    .di2-sect4 p:nth-child(5) img {
+        width: 10%;
+        margin: 10px;
+    }
+
+    .di1-sect5 img {
+        width: 49%;
+        height: 280px;
+    }
+
+    .di1-sect6 {
+        padding-top: 60px;
+    }
+
+    .di1-sect6 p:nth-child(1) {
+        text-align: center;
+        font-size: 35px;
+    }
+
+    .di2-sect6 {
+        width: 80%;
+        height: 320px;
+        margin: 0 auto;
+
+    }
+
+    .di2-sect6 .ph {
+        font-size: 40px;
+        padding-top: 30px;
+    }
+
+    .sub1-sect6 p:nth-child(1) {
+        font-size: 35px;
+    }
+
+    .sub2-sect6 p:nth-child(1) {
+        font-size: 35px;
+      
+    }
+
+    .sect7 {
+        padding-top: 80px;
+        width: 100%;
+    }
+
+    .pri {
+        text-align: center;
+        font-size: 30px;
+        padding-bottom: 15px;
+    }
+
+    .sub1-sect7 {
+        background-color: rgb(10, 3, 21);
+        width: 30%;
+        height: 350px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .sub1-foo {
+        width: 24%;
+    }
+
+    .sub2-foo {
+        width: 25%;
+        margin-top: 7px;
+    }
+
+    .sub2-foo p:nth-child(1) {
+        font-size: 20px;
+    }
+
+    .sub3-foo {
+        width: 25%;
+    }
+
+    .sub3-foo p {
+        font-size: 20px;
+    }
+
+    .sub4-foo {
+        width: 25%;
+        margin-top: 0;
+    }
+
+    .sub4-foo p:nth-child(1) {
+        font-size: 20px;
+        margin-bottom: 5px;
+        margin-top: px;
+
+    }
+
+    .di2-foo {
+        width: 100%;
+        height: 100px;
+    }
+
+    .di2-foo p:nth-child(2) {
+        text-align: center;
+        margin-top: 30px;
+    }
+
+}
+
+
+@media (min-width:1200px) {
+  
+
+    .togg {
+        border: none;
+        border-radius: 5px;
+    }
+
+    .togg i {
+        font-size: 20px;
+    }
+
+    .in {
+        padding: 30px 30px;
+    }
+
+    .di2-he {
+        color: white;
+        padding-top: 120px;
+        padding-left: 15px;
+        width: 50%;
+        margin-left: 20px;
+
+    }
+
+    .di2-he p:nth-child(1) {
+        font-size: 39px;
+        font-weight: 600;
+    }
+
+    .di2-he p:nth-child(2) {
+        line-height: 2;
+        font-size: 20px;
+    }
+
+    .wat {
+        padding: 15px 18px;
+        margin-left: 10px;
+        text-transform: capitalize;
+    }
+
+    .di1-sect1 {
+        width: 100%;
+    }
+
+    .di1-sect1 img {
+        width: 20%;
+        font-size: 20px;
+        background-color: transparent;
+        color: #212529;
+        margin: 10px auto;
+    }
+
+    .sect2 {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        width: 100%;
+    }
+
+    .di1-sect2 {
+        width: 30%;
+        padding-top: 30px;
+    }
+
+    .di1-sect2 img {
+        width: 100%;
+    }
+
+    .di2-sect2 {
+        width: 50%;
+        margin-top: 25px;
+    }
+
+    .sub2-sect2 {
+        padding: 10px;
+        width: 100%;
+    }
+
+    .sect3 {
+        margin-bottom: 170px;
+    }
+
+    .di1-sect3 {
+        margin-top: 50px;
+    }
+
+    .di1-sect3 p:nth-child(1) {
+        width: 60%;
+        padding-top: 5px;
+        padding-left: 20px;
+        height: 50px;
+        margin-bottom: 0px;
+    }
+
+    .di1-sect3 p:nth-child(2) {
+        margin-bottom: 0;
+    }
+
+    .di1-sect4 {
+        height: 500px;
+    }
+
+
+    .last {
+        padding-top: 30px;
+        font-size: 30px;
+    }
+
+    .di1-sect4 p:nth-child(5) img {
+        width: 10%;
+        margin: 10px;
+    }
+
+    .di11-sect4 {
+        width: 55%;
+    }
+
+    .sub1-sect4 {
+        text-align: center;
+        margin-top: 50px;
+        width: 45%;
+    }
+
+    .sub1-sect4 img {
+        width: 20%;
+        margin: 5px 19px 5px 30px;
+    }
+
+    .sub2-sect4 {
+        text-align: center;
+        margin-top: 40px;
+        width: 45%;
+    }
+
+    .di2-sect4 {
+        width: 40%;
+        height: 500px;
+        margin-top: 40px;
+    }
+
+    .di2-sect4 p:nth-child(5) img {
+        width: 10%;
+        margin: 10px;
+    }
+
+    .di1-sect5 {
+        width: 100%;
+    }
+
+    .di1-sect5 img {
+        width: 49%;
+        height: 280px;
+    }
+
+    .di1-sect6 {
+        padding-top: 60px;
+    }
+
+    .di1-sect6 p:nth-child(1) {
+        font-size: 35px;
+        font-family: var(--font-h);
+    }
+
+    .di2-sect6 {
+        width: 80%;
+        height: 320px;
+        margin: 0 auto;
+
+    }
+
+    .di2-sect6 .ph {
+        font-size: 40px;
+        padding-top: 30px;
+    }
+
+    .sub1-sect6 p:nth-child(1) {
+        color: white;
+        font-size: 35px;
+        font-family: var(--font-h);
+    }
+
+    .sub1-sect6 p:nth-child(2) {
+        color: white;
+        font-family: var(--font-h);
+        font-size: 19px;
+        text-transform: capitalize;
+        padding-left: 10px;
+    }
+
+    .sub2-sect6 p:nth-child(1) {
+        font-size: 35px; 
+    }
+
+    .sect7 {
+        padding-top: 80px;
+        width: 100%;
+    }
+
+    .pri {
+        font-size: 30px;
+        padding-bottom: 15px;
+    }
+
+    .sub1-foo {
+        width: 24%;
+    }
+
+    .sub2-foo {
+        width: 25%;
+        margin-top: 7px;
+
+    }
+
+    .sub2-foo p:nth-child(1) {
+        font-size: 20px;
+    }
+ 
+    .sub3-foo {
+        width: 25%;
+
+    }
+
+    .sub3-foo p {
+        font-size: 20px;
+    }
+
+    .sub4-foo {
+        width: 25%;
+        margin-top: 0;
+    }
+
+    .sub4-foo p:nth-child(1) {
+        font-size: 20px;
+    }
+
+    .di2-foo {
+        width: 100%;
+        height: 100px;
+    }
+
+    .di2-foo p:nth-child(2) {
+        text-align: center;
+        margin-top: 30px;
+    }
+}
+
+@media (min-width:1400px) {}
